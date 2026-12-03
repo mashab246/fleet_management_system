@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h1>Edit Vehicle</h1>
+
+<form action="" method="post">
+    {% csrf_token %}
+    {{route_edit_form}}
+    <button type="submit">
+        save route
+    </button>
+</form>
+
+{% if msg %}
+{{msg}}
+{% endif %}
+
+{% endblock  %}

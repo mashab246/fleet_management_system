@@ -1,0 +1,44 @@
+{% extends "base.html" %}
+
+{% block  content %}
+<h1>OUR VEHICLES</h1>
+
+<a href="{% url 'add_vehicle_page' %}">Add Vehicle</a>
+
+<table border = "1">
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Vehicle id</th>
+            <th>Reg No</th>
+            <th>Vehicle Type</th>
+            <th>Capacity</th>
+            <th>Fuel Type</th>
+            <th>Assigned Faculty</th>
+            <th>Mileage</th>
+        </tr>
+    </thead>
+    <tbody>
+        {% for vehicle in vehicles %}
+        <tr>
+            <td>{{vehicle.id}}</td>
+            <td>{{vehicle.vechicle_id}}</td>
+            <td>{{vehicle.reg_no}}</td>
+            <td>{{vehicle.vechicle_type}}</td>
+            <td>{{vehicle.seating_capacity}}</td>
+            <td>{{vehicle.fuel_type}}</td>
+            <td>{{vehicle.assigned_faculty}}</td>
+            <td>{{vehicle.current_mileage}}</td>
+            <td>
+                <a href="{% url 'vehicle_edit_page' vehicle.pk %}">EDIT</a>
+            </td>
+            <td>
+                <a href="{% url 'delete_vehicle_page' vehicle.pk %}">DELETE</a>
+            </td>
+        </tr>
+        {% endfor %}
+    </tbody>
+</table>
+
+{% endblock  %}
+

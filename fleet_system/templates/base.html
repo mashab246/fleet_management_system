@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>WELCOME TO THE IUIU FLEET MANAGEMENT SYSTEM</h1>
+
+    <nav>
+        <a href="{% url 'vehicle_page' %}">Vehicles</a>
+        <a href="{% url 'driver_page' %}">Drivers</a>
+        <a href="{% url 'route_page' %}">Routes</a>
+        <a href="{% url 'trip_page' %}">Trips</a>
+    </nav>
+
+    {% block content %}
+    {% endblock  %}
+    
+
+</body>
+</html>

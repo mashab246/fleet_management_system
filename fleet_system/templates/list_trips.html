@@ -1,0 +1,35 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h1>OUR TRIPS</h1>
+
+<table border = "1">
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Trip Date</th>
+            <th>Vehicle</th>
+            <th>Driver</th>
+            <th>Route</th>
+            <th>Departure Time</th>
+            <th>Return Time</th>
+            <th>Trip Purpose</th>
+        </tr>
+    </thead>
+    <tbody>
+        {% for trip in trips %}
+        <tr>
+            <td>{{trip.id}}</td>
+            <td>{{trip.trip_date}}</td>
+            <td>{{trip.vechicle}}</td>
+            <td>{{trip.driver}}</td>
+            <td>{{trip.route}}</td>
+            <td>{{trip.departure_time}}</td>
+            <td>{{trip.expected_return_time}}</td>
+            <td>{{trip.purpose_of_trip}}</td>
+        </tr>
+        {% endfor %}
+    </tbody>
+</table>
+
+{% endblock %}

@@ -1,0 +1,15 @@
+<h1>DELETE ACTION CAN NOT BE REVERSED</h1>
+
+<p>Are you sur you want to delete {{Vehicle}}</p>
+
+<form action="">
+    {% csrf_token %}
+
+    <button type="submit">
+        confirm Delete
+    </button>
+
+    <a href="{% url 'vehicle_page' %}">
+        cancel
+    </a>
+</form>
